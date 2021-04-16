@@ -15,3 +15,5 @@ The sanity check can be performed by printing each VCF field using any VCF APIs 
     - Check if any insertion sequence is missing for <INS> records in the input VCF.
 
     - Especially, Manta uses the key `SVINSSEQ` to represent the insertion sequence. Set `--ins-info-key` to `SVINSSEQ` if you use Manta output as the input VCF.
+- `Different padding base for REF and ALT at ...`
+    - Check your VCF to see if at this record the padding base is the same between REF and ALT
